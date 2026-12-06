@@ -106,7 +106,7 @@ The source data reports Other / unclear at **1,900/week**, **28%** repeat contac
 
 Track ticket-created and ticket-closed timestamps, hand-offs, reopen/repeat status, routing outcomes, human approvals, and script pass/fail. Confirm the baseline before launch; do not improve resolution time by increasing unresolved tickets.
 
-## Task 6 — Major Risks, Assumptions & Contingency Plan
+## Task 6 — Major Risks, Assumptions & Assumption Plan
 
 | Risk | Control |
 |---|---|
@@ -122,7 +122,7 @@ Track ticket-created and ticket-closed timestamps, hand-offs, reopen/repeat stat
 | `Depends` is scored **0.5 (50%)** between No (**0**) and Yes (**1**). | Midpoint assumption for unclear requests that may need privileged action. |
 | A technically capable **3-person** team can tune prompts, IAM rules, and scripts. | Keeps the 3-month pilot practical without assuming a larger team. |
 
-| If a target is missed | Diagnose | Contingency |
+| If a target is missed | Diagnose | Assumption |
 |---|---|---|
 | Resolution remains slow | Split created-to-closed time into intake, approval wait, and script run. | Add approval reminders / backup approvers; optimize slow scripts or investigate affected laptops. |
 | Scripts fail on some laptops | Review infra reports by OS, device health, and network state. | Add a health check; skip incompatible devices and route to Desktop Support with logs. |
